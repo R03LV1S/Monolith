@@ -1,4 +1,4 @@
-# Monolith V1 — Sovereign AI Node
+# Monolith — Sovereign AI Node
 
 **Zero-Cloud, Fully Autonomous, Local Cognitive System**
 
