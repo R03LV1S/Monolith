@@ -1,0 +1,8 @@
+# Default owner for everything
+* @R03LV1S
+
+# Security-sensitive paths
+/src/monolith/security/ @R03LV1S
+
+# Cognition engine
+/src/monolith/cognition/ @R03LV1S
