@@ -29,8 +29,4 @@ Please do **not** open public issues for security vulnerabilities. We will coord
 
 ## Security Model
 
-Monolith is designed as a sovereign, zero-cloud system. Key security principles:
-- All inference runs locally by default
-- No telemetry or phone-home
-- P2P mesh uses Ed25519 cryptographic identity
-- Terminal sessions run under Win32 Job Objects
+Monolith is designed as a sovereign, zero-cloud system. All inference runs locally by default with no telemetry or phone-home. For details on security architecture, please contact Support@monolith-ai.store.
