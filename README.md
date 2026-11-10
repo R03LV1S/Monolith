@@ -8,7 +8,7 @@ Monolith is a 100% sovereign, self-improving cognitive system designed to run en
 
 ## 🚀 Quick Start (Windows)
 
-Monolith V1 is completely portable and self-contained. It includes an embedded Python 3.11 runtime and a bootstrap local language model. You do not need to install Python, configure environment variables, or install build tools.
+Monolith is completely portable and self-contained. It includes an embedded Python 3.11 runtime and a bootstrap local language model. You do not need to install Python, configure environment variables, or install build tools.
 
 ### 1-Click Launch (Recommended)
 Simply double-click Monolith shortcut icon ("Monolith.lnk") or \bin\Monolith.exe.
