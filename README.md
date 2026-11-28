@@ -116,7 +116,7 @@ Monolith/
 │   ├── memory/                # Episodic, vector, hermetic vault & knowledge graph
 │   ├── network/               # P2P mesh transport, noise handshake, discovery
 │   ├── security/              # TPM/root-of-trust, immune system & audit logging
-│   └── web/                   # Sovereign FastAPI/FastHTML dashboard & 3D UI
+│   └── web/                   # Sovereign FastAPI dashboard & 3D UI
 └── tests/                     # Automated unit and integration verification suites
 ```
 
