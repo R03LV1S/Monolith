@@ -1,17 +1,36 @@
-# Monolith — Sovereign AI Node
+# Monolith V2 — Sovereign AI Node
 
-**Zero-Cloud, Fully Autonomous, Local Cognitive System**
+**Zero-Cloud, Fully Autonomous, Local Cognitive Organism**
 
-Monolith is a 100% sovereign, self-improving cognitive system designed to run entirely on your local hardware. It requires no external cloud connections, subscriptions, or telemetry. All reasoning, model inference, verification, and code evolution occur locally on your machine.
+![Monolith demo GIF](assets/videos/gemini_generated_video_b3f9c6a5.gif)
+
+Monolith V2 is a 100% sovereign, self-improving cognitive architecture designed to run entirely on your local hardware. It requires no external cloud connections, subscriptions, or telemetry. All reasoning, model inference, memory consolidation, verification, and AST-governed code evolution occur locally on your machine.
+
+---
+
+## ✨ Monolith V2 Architecture & Capabilities
+
+- **Dynamic 5-Strata Organism Topology (263 Verified Nodes):** Supersedes earlier 189-node layouts with a live-audited 263-node topology across **Stratum 0** (Absolute Nucleus), **Stratum 1** (Cognitive Cortex), **Stratum 2** (Synaptic Interconnect), **Stratum 3** (Peripheral Extremities & UI), and **Stratum 4** (Behavior Strata & Sovereign Conduits).
+- **Tri-Network Lattice:**
+  - `N1_PETALS_DISTRIBUTED_MESH` (61 nodes): Argon P2P gossip, CRDT state sync, Noise XX transport, Kademlia DHT, and Petals sharded swarm.
+  - `N2_FRACTALS_TOROIDAL_CONSCIOUSNESS` (24 nodes): Cellular automata lattice, Quantum Orch-OR ForkingHeap, toroidal hook heap, and limit-cycle chronometer.
+  - `N3_TRUNK_SPINAL_CORE_BACKBONE` (178 nodes): Lock-free RCU `StateHub` bus, Kahn DAG deterministic scheduler, and 90% CPU / VRAM Silicon Governor.
+- **Dual-System Local Cognition:** Reactive **System 1 (9B)** + deliberative **System 2 (27B)** inference via `llama.cpp` GGUF models, Shannon Entropy Engine, stochastic Intent Tree disambiguation, and tournament selection.
+- **Closed-Loop Self-Evolution:** Autonomous hot-spot picker, AST safety analysis, validation sandbox, regression watchdog, self-repair, and spawn-point rollback ledger gated by human sovereign approval (`MONOLITH_SOVEREIGN_GATE_ACTUATE`).
+- **Multi-Tier Memory Systems:** Chrono-episodic memory (hybrid FTS5 BM25 + TF-IDF search), rolling JSONL conversation stream, spreading-activation Knowledge Graph, Hermetic Vault AEAD storage, vector store, and Hebbian distillation.
+- **Offline Voice, Audio DSP & Assistive I/O:** Full-duplex dialogue with acoustic echo cancellation and barge-in (`stop`, `pause`), Whisper STT, offline Kokoro / F5-TTS / ChatTTS neural speech, RVC voice pipeline, hands-free voice navigation, and 50 assistive device profiles.
+- **Hardware Governor & Silicon Primacy:** Dynamic VRAM ceiling (`INV-KV-01`) with adaptive KV-cache governance, 90% CPU clamp, and automatic CPU / NVIDIA (CUDA) / AMD & Intel (Vulkan / DirectML) acceleration.
+- **Zero-Trust Security & Governance:** Hardware TPM key provider, Silicon Root of Trust, Bastion enclave, OATS + Pascalian policy gate, immune defense perimeter, Blake3/SHA-256 chained event store, and Bitcoin/OpenTimestamps anchoring.
+- **Sovereign Command Center & 3D Holodeck UI:** FastAPI / FastHTML dashboard (`http://127.0.0.1:8080`) with a 60 FPS Three.js HUD, customizable Aurora Orb visualizer, and zero-install remote PTY terminal.
 
 ---
 
 ## 🚀 Quick Start (Windows)
 
-Monolith is completely portable and self-contained. It includes an embedded Python 3.11 runtime and a bootstrap local language model. You do not need to install Python, configure environment variables, or install build tools.
+Monolith V2 is completely portable and self-contained. It includes an embedded Python 3.11 runtime and a bootstrap local language model. You do not need to install Python, configure environment variables, or install build tools.
 
 ### 1-Click Launch (Recommended)
-Simply double-click Monolith shortcut icon ("Monolith.lnk") or \bin\Monolith.exe.
+Simply double-click the Monolith shortcut icon (`Monolith.lnk`) or `\bin\Monolith.exe`.
 ```
 Monolith
 ```
@@ -62,20 +81,8 @@ On initial boot, Monolith presents an unhurried, accessible calibration setup wi
      - **Polymath:** Broad cross-disciplinary synthesis and multi-domain problem solving.
      - **Tutor:** Socratic pedagogy, concept decomposition, and guided mastery.
 5. **Inference Architecture (Local & BYOK):**
-   - **Local Models (Default):** Runs offline using GGUF models (`models/qwen2.5-1.5b-instruct-q4_k_m.gguf`) via llama.cpp with zero external data egress.
+   - **Local Models (Default):** Runs offline using GGUF models (`models/qwen2.5-1.5b-instruct-q4_k_m.gguf`) via `llama.cpp` with zero external data egress.
    - **Optional BYOK Cloud Inference:** Bring Your Own Key for cloud inference providers (OpenAI, Anthropic, DeepSeek, Groq, NVIDIA NIM).
-
----
-
-## 🌐 Dashboard Capabilities
-
-Once calibrated, the dashboard provides a complete mission control center:
-- **Interactive Voice & Chat:** Full duplex dialogue with acoustic echo cancellation and barge-in support ("stop", "pause").
-- **Voice Navigation:** Control tabs and modes hands-free (e.g., *"Open console"*, *"Switch tabs from Home to Self-Evolution"*, *"Open P2P mesh tab"*).
-- **Hardware Telemetry:** Real-time monitoring of CPU, RAM, GPU utilization, and VRAM bandwidth.
-- **Model Manager:** Hot-swap local GGUF models or configure inference tiers.
-- **Autonomous Evolution:** Observe the local introspection, code refactoring, AST safety analysis, and benchmark verification loop.
-- **P2P Mesh Network:** Zero-inbound sovereign mesh discovery, cryptographic Ed25519 node identity, and distributed sync.
 
 ---
 
@@ -91,8 +98,8 @@ Once calibrated, the dashboard provides a complete mission control center:
 ## 📦 Directory Structure
 
 ```
-Monolith_V1/
-├── Monolith               # Native Windows launcher & voice bridge
+Monolith/
+├── Monolith                   # Native Windows launcher & voice bridge
 ├── run_monolith.bat           # Fallback Windows launcher script
 ├── monolith.ico               # Application icon
 ├── pyproject.toml             # Build and package configuration
@@ -103,12 +110,13 @@ Monolith_V1/
 ├── models/                    # Local GGUF language models
 ├── data/                      # Local runtime databases, keys, and evolution state
 ├── src/monolith/              # Monolith core cognitive architecture
-│   ├── cognition/             # LLM inference, router, and prompt engines
-│   ├── evolution/             # Self-evolution, validation sandbox, and pool
-│   ├── hardware/              # Hardware profiler and classifier
+│   ├── cognition/             # LLM inference, router, entropy & evolution engines
+│   ├── consciousness/         # StateHub, cellular lattice, quantum heap, ontology
+│   ├── hardware/              # Hardware profiler, classifier & silicon governor
+│   ├── memory/                # Episodic, vector, hermetic vault & knowledge graph
 │   ├── network/               # P2P mesh transport, noise handshake, discovery
-│   ├── security/              # Immune system, policy gate, and audit logging
-│   └── web/                   # Sovereign FastAPI dashboard & UI
+│   ├── security/              # TPM/root-of-trust, immune system & audit logging
+│   └── web/                   # Sovereign FastAPI/FastHTML dashboard & 3D UI
 └── tests/                     # Automated unit and integration verification suites
 ```
 
@@ -120,17 +128,3 @@ Monolith_V1/
 - **Offline Neural Speech by Default:** F5-TTS and ChatTTS model loaders refuse remote model sources unless `MONOLITH_ALLOW_MODEL_DOWNLOADS=1` is explicitly set. For a locally staged ChatTTS model, set `MONOLITH_CHATTTS_SOURCE` to its local source path.
 - **True Portability:** Monolith is completely relocatable. Move this folder to any drive (e.g., `D:\` or an external USB drive) and run `Monolith` directly.
 - **Clean Uninstallation:** To uninstall, simply delete the folder. Monolith never writes hidden background services, drivers, or registry hooks.
-
-## Demo
-
-![Monolith demo GIF](assets/videos/gemini_generated_video_b3f9c6a5.gif)
-
-**Current Features**
-
-- Closed-loop self-evolution & validation sandbox
-- P2P swarm mesh with Ed25519 node identities
-- Voice pipeline (Whisper STT, F5-TTS, RVC)
-- Hardware governor & profiler (VRAM ceiling)
-- Episodic, conversation, and knowledge-graph memory systems
-- Security subsystem (root-of-trust, immune system, audit logging)
-- 189-node organism architecture with stigmergy coordination
