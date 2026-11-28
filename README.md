@@ -21,7 +21,7 @@ Monolith V2 is a 100% sovereign, self-improving cognitive architecture designed 
 - **Offline Voice, Audio DSP & Assistive I/O:** Full-duplex dialogue with acoustic echo cancellation and barge-in (`stop`, `pause`), Whisper STT, offline Kokoro / F5-TTS / ChatTTS neural speech, RVC voice pipeline, hands-free voice navigation, and 50 assistive device profiles.
 - **Hardware Governor & Silicon Primacy:** Dynamic VRAM ceiling (`INV-KV-01`) with adaptive KV-cache governance, 90% CPU clamp, and automatic CPU / NVIDIA (CUDA) / AMD & Intel (Vulkan / DirectML) acceleration.
 - **Zero-Trust Security & Governance:** Hardware TPM key provider, Silicon Root of Trust, Bastion enclave, OATS + Pascalian policy gate, immune defense perimeter, Blake3/SHA-256 chained event store, and Bitcoin/OpenTimestamps anchoring.
-- **Sovereign Command Center & 3D Holodeck UI:** FastAPI / FastHTML dashboard (`http://127.0.0.1:37337`) with a 60 FPS Three.js HUD, customizable Aurora Orb visualizer, and zero-install remote PTY terminal.
+- **Sovereign Command Center & 3D Holodeck UI:** FastAPI dashboard (`http://127.0.0.1:37337`) with a 60 FPS WebGL2 / Canvas 3D Holodeck HUD, customizable Aurora Orb visualizer, and zero-install PWA remote terminal.
 
 ---
 
