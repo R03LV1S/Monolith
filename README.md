@@ -120,3 +120,17 @@ Monolith_V1/
 - **Offline Neural Speech by Default:** F5-TTS and ChatTTS model loaders refuse remote model sources unless `MONOLITH_ALLOW_MODEL_DOWNLOADS=1` is explicitly set. For a locally staged ChatTTS model, set `MONOLITH_CHATTTS_SOURCE` to its local source path.
 - **True Portability:** Monolith is completely relocatable. Move this folder to any drive (e.g., `D:\` or an external USB drive) and run `Monolith` directly.
 - **Clean Uninstallation:** To uninstall, simply delete the folder. Monolith never writes hidden background services, drivers, or registry hooks.
+
+## Demo
+
+![Monolith demo GIF](assets/videos/gemini_generated_video_b3f9c6a5.gif)
+
+**Current Features**
+
+- Closed-loop self-evolution & validation sandbox
+- P2P swarm mesh with Ed25519 node identities
+- Voice pipeline (Whisper STT, F5-TTS, RVC)
+- Hardware governor & profiler (VRAM ceiling)
+- Episodic, conversation, and knowledge-graph memory systems
+- Security subsystem (root-of-trust, immune system, audit logging)
+- 189-node organism architecture with stigmergy coordination
